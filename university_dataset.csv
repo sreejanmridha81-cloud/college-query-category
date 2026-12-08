@@ -1,0 +1,801 @@
+id,text,category,priority,source_type
+TKT-0001,My date of birth on the university admission portal doesn't match my passport.,administration,medium,synthetic
+TKT-0002,Where can I get a student travel concession form signed for booking train tickets home?,administration,low,anonymised
+TKT-0003,How do I get my degree certificate attested by the registrar for overseas employment?,administration,low,synthetic
+TKT-0004,Can IT restore a deleted project folder from my institutional OneDrive account?,technical support,low,synthetic
+TKT-0005,I need a clearance stamp from the library and sports department on my leaving form.,administration,medium,synthetic
+TKT-0006,The wireless presenter clicker in Auditorium A isn't advancing PowerPoint slides.,technical support,medium,synthetic
+TKT-0007,Can I submit my dissertation draft electronically instead of printing a physical copy?,academics,low,anonymised
+TKT-0008,The hostel generator didn't kick in during last night's power cut.,hostel,medium,synthetic
+TKT-0009,I need a letter from the administration confirming my hostel residency for address proof.,administration,medium,synthetic
+TKT-0010,"The Wi-Fi access point mounted in the hostel hallway is blinking red—wait, I need the maintenance guy to fix the loose wall bracket.",hostel,medium,anonymised
+TKT-0011,Can I borrow a VGA-to-HDMI adapter from the IT helpdesk for my presentation?,technical support,low,synthetic
+TKT-0012,Can I request a transcript showing both SGPA and equivalent percentage marks?,academics,low,anonymised
+TKT-0013,Why does the library e-journal proxy ask me to log in repeatedly every five minutes?,technical support,medium,anonymised
+TKT-0014,Is there a common study room with air conditioning open after midnight?,hostel,low,synthetic
+TKT-0015,The classroom allotted for Theory of Computation doesn't have enough seating capacity.,academics,medium,anonymised
+TKT-0016,The face-recognition attendance scanner at the hostel entrance isn't recognizing me.,hostel,medium,synthetic
+TKT-0017,Our professor hasn't uploaded the lecture slides for Module 3 of Computer Networks.,academics,medium,synthetic
+TKT-0018,How do I check if my elective course counts toward my major GPA?,academics,low,anonymised
+TKT-0019,My institutional Microsoft Teams account won't let me join external organization calls.,technical support,medium,anonymised
+TKT-0020,I lost my old phone and can't complete two-factor authentication for my college login.,technical support,medium,synthetic
+TKT-0021,Can IT inspect the network drop in Office 204 as the IP phone has no dial tone?,technical support,low,anonymised
+TKT-0022,The RJ45 Ethernet wall jack in my hostel room shows 'Unidentified Network' with no internet.,technical support,medium,anonymised
+TKT-0023,How do I request an increase in my university email attachment size limit?,technical support,low,synthetic
+TKT-0024,I need an official fee paid certificate for my parents' income tax exemption filing.,administration,medium,synthetic
+TKT-0025,Where do I submit my medical certificate to excuse my absence from the lab test?,academics,low,synthetic
+TKT-0026,The Wi-Fi signal in the third-floor corridor of the academic block is extremely weak.,technical support,medium,synthetic
+TKT-0027,What is the plagiarism threshold allowed by Turnitin for master's dissertation submissions?,academics,low,synthetic
+TKT-0028,How do I configure proxy authentication for Gradle and Maven in Android Studio?,technical support,low,synthetic
+TKT-0029,Where do I submit the indemnity bond for participating in an inter-university sports meet?,administration,low,anonymised
+TKT-0030,Can IT technicians recover unsaved source code from a frozen workstation in Lab 1?,technical support,low,anonymised
+TKT-0031,The LAN cable provided in the research lab is damaged and drops packets.,technical support,medium,anonymised
+TKT-0032,How do I request a replacement for a damaged convocation degree folder?,administration,low,synthetic
+TKT-0033,Can IT whitelist our hackathon API endpoint on the campus firewall for testing?,technical support,low,synthetic
+TKT-0034,The washing machines in the laundry room of Girls Hostel Block A are out of order.,hostel,high,anonymised
+TKT-0035,I need permission from the chief warden to leave campus at 5 AM for my flight.,hostel,medium,synthetic
+TKT-0036,I am getting a 502 Bad Gateway error when trying to open the student ERP portal.,technical support,low,anonymised
+TKT-0037,I need a fee demand letter addressed to my bank to release my education loan installment.,administration,medium,anonymised
+TKT-0038,Who is the night-duty caretaker for Hostel Block F this week?,hostel,low,synthetic
+TKT-0039,Who approves the booking of the seminar hall for a non-academic club orientation?,administration,low,anonymised
+TKT-0040,Where do I collect my caution deposit refund cheque?,administration,low,anonymised
+TKT-0041,The printer in the computer center is out of toner and showing a paper jam.,technical support,medium,anonymised
+TKT-0042,I received an incomplete grade in Operating Systems due to a pending lab evaluation.,academics,medium,synthetic
+TKT-0043,My account got locked after too many failed login attempts on the grade portal.,technical support,high,anonymised
+TKT-0044,Where do I find the list of approved departmental electives for the sixth semester?,academics,low,synthetic
+TKT-0045,Why is access to Hugging Face model downloads throttled on the lab network?,technical support,medium,synthetic
+TKT-0046,The ceiling-mounted projector in Room 302 shows a 'No Signal' message over HDMI.,technical support,medium,anonymised
+TKT-0047,When will the revised mess timetable for next month be posted on the notice board?,hostel,low,synthetic
+TKT-0048,The digital signage screen in the main lobby is displaying a 'No Input' error.,technical support,medium,synthetic
+TKT-0049,The Wi-Fi signal inside the hostel study lounge drops completely after 9 PM.,technical support,medium,anonymised
+TKT-0050,My college email domain isn't being recognized for the free GitHub Student Developer Pack.,technical support,medium,anonymised
+TKT-0051,How are relative grades computed when fewer than twenty students enroll in an elective?,academics,low,synthetic
+TKT-0052,My profile photo on the student portal is stretched and distorted.,technical support,medium,anonymised
+TKT-0053,What is the late payment fine per day if semester fees are paid after the due date?,administration,low,synthetic
+TKT-0054,My lab partner's roll number wasn't linked to our submitted group project report.,academics,medium,synthetic
+TKT-0055,What is the minimum attendance needed to avoid debarment from semester finals?,academics,low,synthetic
+TKT-0056,My lab grade shows incomplete even though I attended all sessions and the final viva.,academics,medium,synthetic
+TKT-0057,The mosquito net on the corridor ventilator is torn.,hostel,medium,anonymised
+TKT-0058,My midterm marks were entered under the wrong student registration number.,academics,medium,synthetic
+TKT-0059,What is the fee structure for international students admitted under the NRI quota?,administration,low,synthetic
+TKT-0060,Can we keep an electric kettle in the hostel room or is it against the rules?,hostel,medium,anonymised
+TKT-0061,The study lamp socket in Room 306 sparks whenever the switch is toggled.,hostel,high,synthetic
+TKT-0062,How long does it take to process a refund after cancelling hostel accommodation?,administration,medium,anonymised
+TKT-0063,The classroom projector remote in Room 210 is missing its battery cover and won't work.,technical support,medium,anonymised
+TKT-0064,The syllabus for Object-Oriented Programming in C++ was updated this academic year.,academics,medium,synthetic
+TKT-0065,I need a no-dues clearance certificate signed by all departments before convocation.,administration,medium,synthetic
+TKT-0066,The towel rod and soap dish in the attached bathroom came off the wall.,hostel,medium,synthetic
+TKT-0067,"My tuition fee payment was debited from my bank account, but the portal still shows pending.",administration,high,anonymised
+TKT-0068,Where is the office for collecting alumni transcripts in sealed envelopes?,administration,low,synthetic
+TKT-0069,The answer booklet inspection window closes tomorrow; where is the exam cell room?,academics,low,synthetic
+TKT-0070,How do I request compute hours on the department's high-performance server?,technical support,low,synthetic
+TKT-0071,How do I connect to the department SMB network storage drive from Windows 11?,technical support,low,anonymised
+TKT-0072,Where do I report a lost wallet found near the main administrative gate?,administration,low,synthetic
+TKT-0073,My father's occupation and income details need updating in the scholarship records.,administration,medium,anonymised
+TKT-0074,Where do we collect the convocation gowns and caps prior to the ceremony?,administration,low,synthetic
+TKT-0075,There has been no hot water supply in the second-floor washrooms since yesterday morning.,hostel,high,synthetic
+TKT-0076,How much is the late fine if a student returns to the hostel after 10 PM without permission?,hostel,medium,synthetic
+TKT-0077,The mid-term question paper had a printing error in the last numerical question.,academics,medium,synthetic
+TKT-0078,The flushing lever in stall 2 of the first-floor washroom is snapped off.,hostel,medium,anonymised
+TKT-0079,The keyboard and mouse on Workstation 18 in the Programming Lab are unresponsive.,technical support,medium,anonymised
+TKT-0080,One of the server racks in the data center is beeping with a temperature alarm.,technical support,medium,synthetic
+TKT-0081,The RO water purifier on the ground floor is showing a red filter change indicator.,hostel,medium,synthetic
+TKT-0082,How is the relative grading curve determined for large core classes?,academics,medium,synthetic
+TKT-0083,The main entrance door of Block E doesn't latch properly.,hostel,medium,synthetic
+TKT-0084,My parcel arrived at the main security gate; till what time can I collect it?,hostel,low,anonymised
+TKT-0085,The soap dispensers in the common washrooms are always empty.,hostel,medium,synthetic
+TKT-0086,Where do I pay the fine for damaging library property so I can clear my no-dues?,administration,low,synthetic
+TKT-0087,What documents are required to claim the sibling concession on tuition fees?,administration,medium,anonymised
+TKT-0088,The course outcome survey link on the academic portal is showing an expired session.,academics,medium,synthetic
+TKT-0089,How is the best-of-two quiz policy applied in Engineering Chemistry?,academics,medium,synthetic
+TKT-0090,Is there an online tracking portal for document requests submitted to the registrar's office?,administration,low,anonymised
+TKT-0091,My institutional GitLab account is blocked due to inactivity; please reactivate it.,technical support,high,anonymised
+TKT-0092,Is there an online portal to track the status of bonafide and transcript requests?,administration,low,anonymised
+TKT-0093,I need an official curriculum structure document for my graduate school application.,academics,medium,anonymised
+TKT-0094,When does online hostel room selection begin for second-year students?,hostel,low,synthetic
+TKT-0095,Can IT provide a temporary Wi-Fi voucher for guest speakers attending our workshop?,technical support,low,synthetic
+TKT-0096,How do I request a departmental subdomain for hosting our student journal website?,technical support,low,synthetic
+TKT-0097,I need clearance signatures from the sports complex and hostel office on my withdrawal form.,administration,medium,anonymised
+TKT-0098,Can I authorize a friend to collect my migration certificate from the admin office?,administration,low,synthetic
+TKT-0099,The ceiling fan in Room 304 of Block B is making a loud grinding noise.,hostel,medium,synthetic
+TKT-0100,How long does it take for the accounts office to verify an international wire transfer?,administration,medium,anonymised
+TKT-0101,My marks for the DBMS practical viva have not been updated on the grade card.,academics,medium,anonymised
+TKT-0102,The main collapsible iron gate of Block G is rusty and hard to slide shut.,hostel,medium,anonymised
+TKT-0103,"The plagiarism check limit for the research paper submission is set at 15%, right?",academics,medium,anonymised
+TKT-0104,When is the last date to withdraw from a course with a W grade?,academics,low,anonymised
+TKT-0105,I want to request a letter of recommendation from my professor for summer research internships.,academics,medium,synthetic
+TKT-0106,I need clarification on the grading rubric for the Data Structures lab assignment.,academics,medium,anonymised
+TKT-0107,Our faculty mentor hasn't signed off on our internship evaluation form yet.,academics,medium,synthetic
+TKT-0108,How do I cancel my university bus pass and claim a partial refund?,administration,low,synthetic
+TKT-0109,Are there any workshops on LaTeX formatting organized by the department?,academics,medium,anonymised
+TKT-0110,Is there a workshop on research methodology and academic writing this month?,academics,low,anonymised
+TKT-0111,Where is the first-aid kit kept in Girls Hostel Block C for minor injuries?,hostel,low,anonymised
+TKT-0112,How do I cancel my approved weekend leave pass since my travel plans changed?,hostel,low,synthetic
+TKT-0113,I need a visa support letter from the registrar for attending an international summit.,administration,medium,anonymised
+TKT-0114,Two-factor authentication is locked because I changed my phone number.,technical support,high,anonymised
+TKT-0115,What is the procedure for transferring from the regular B.Tech program to the dual-degree track?,administration,low,anonymised
+TKT-0116,Are extra remedial classes scheduled before the final exams for Engineering Mathematics?,academics,medium,anonymised
+TKT-0117,The campus Wi-Fi router in the Electronics department drops connections every ten minutes.,technical support,medium,anonymised
+TKT-0118,I need an NOC from the administration to participate in an external exchange program.,administration,medium,synthetic
+TKT-0119,How are AC hostel rooms allotted—first-come-first-served or based on CGPA?,hostel,medium,anonymised
+TKT-0120,There is a severe mosquito issue in the ground-floor rooms; can we get fogging done?,hostel,medium,synthetic
+TKT-0121,Are lab coats mandatory for all first-year Chemistry and Workshop lab sessions?,academics,medium,anonymised
+TKT-0122,There is a water leak from the bathroom ceiling in Room 215 of Block D.,hostel,high,synthetic
+TKT-0123,How do I configure proxy settings for pip and conda on the lab network?,technical support,low,synthetic
+TKT-0124,Where do I get the registrar's official seal on my police verification form for a passport?,administration,low,synthetic
+TKT-0125,Can I get a provisional pass certificate before the formal convocation ceremony?,administration,low,anonymised
+TKT-0126,Our group needs permission to use the robotics lab after 6 PM for our capstone prototype.,academics,medium,synthetic
+TKT-0127,The online fee payment gateway timed out right after verifying my UPI transaction.,technical support,medium,synthetic
+TKT-0128,Can diabetic or sick students get special bland food prepared in the mess?,hostel,medium,anonymised
+TKT-0129,I want to apply for a branch change after the first year based on my CGPA.,academics,medium,synthetic
+TKT-0130,How do I access the university's licensed SPSS statistical software remotely?,technical support,low,synthetic
+TKT-0131,"My semester tuition fee was deducted via net banking, but the receipt hasn't generated.",administration,high,synthetic
+TKT-0132,Where do I get the thesis formatting template in LaTeX from the department?,academics,low,anonymised
+TKT-0133,When will the end-semester exam timetable be published on the portal?,academics,low,synthetic
+TKT-0134,My national scholarship payment failed because my bank account wasn't mapped to NPCI.,administration,medium,synthetic
+TKT-0135,What is the credit weightage for the summer industrial training evaluation?,academics,low,synthetic
+TKT-0136,The washroom exhaust window is stuck open and lets rain inside.,hostel,medium,anonymised
+TKT-0137,The online fee portal didn't apply my merit scholarship discount before generating the challan.,administration,medium,synthetic
+TKT-0138,The uploaded solution key for Homework 2 contains a calculation error in problem three.,academics,medium,synthetic
+TKT-0139,I'm getting a 'Certificate Revoked' error when connecting to the campus VPN.,technical support,low,synthetic
+TKT-0140,Are visitors allowed in the hostel common lounge during daytime hours?,hostel,medium,anonymised
+TKT-0141,My Windows activation watermark appeared on the lab workstation.,technical support,medium,anonymised
+TKT-0142,The wireless lapel microphone in Auditorium B has severe audio feedback and static.,technical support,medium,anonymised
+TKT-0143,The badminton court floodlights outside Hostel 3 are not turning on at dusk.,hostel,medium,anonymised
+TKT-0144,Ethernet port B2 in my hostel room has no internet connectivity.,technical support,medium,anonymised
+TKT-0145,The audio system and wireless mic in the seminar hall are producing heavy static.,technical support,medium,anonymised
+TKT-0146,My room fan regulator is broken and only runs at maximum speed.,hostel,high,synthetic
+TKT-0147,How can I access IEEE Xplore journals from off-campus for my literature survey?,academics,low,synthetic
+TKT-0148,How do I check my remaining credit requirements in the degree audit dashboard?,academics,low,anonymised
+TKT-0149,The web portal for submitting reimbursement claims crashes when uploading receipts.,technical support,high,anonymised
+TKT-0150,The university student mobile app crashes on iOS 18 when opening the exam schedule tab.,technical support,high,anonymised
+TKT-0151,The HDMI wall plate in Seminar Hall 3 is loose inside the junction box.,technical support,medium,synthetic
+TKT-0152,What is the minimum CGPA required to qualify for honors specialization?,academics,low,anonymised
+TKT-0153,What is the procedure for obtaining a transfer certificate mid-year?,administration,low,anonymised
+TKT-0154,What is the fee for courier delivery of degree certificates to an overseas address?,administration,low,anonymised
+TKT-0155,Who approves late-night return requests when a student's flight is delayed?,hostel,low,anonymised
+TKT-0156,The audio amplifier in Room 105 emits a loud hum whenever a laptop is plugged in.,technical support,low,anonymised
+TKT-0157,Where do I submit the physical copy of my online fee payment challan?,administration,low,anonymised
+TKT-0158,What is the fee structure for repeating a semester?,administration,low,synthetic
+TKT-0159,Where is the lost-and-found box maintained in Boys Hostel Block D?,hostel,low,synthetic
+TKT-0160,My mother's name is misspelled on my provisional degree certificate; how do I get it corrected?,administration,low,synthetic
+TKT-0161,Are scientific non-programmable calculators permitted in the Engineering Mechanics exam?,academics,medium,anonymised
+TKT-0162,My browser auto-fill locked my student portal account after repeated failed attempts.,technical support,high,anonymised
+TKT-0163,What is the weightage of class participation and quizzes in the final course grade?,academics,low,synthetic
+TKT-0164,I need help understanding how CGPA is calculated across eight semesters.,academics,medium,anonymised
+TKT-0165,Are induction cooktops or electric irons permitted inside hostel bedrooms?,hostel,medium,synthetic
+TKT-0166,Can I request a room change for the next semester due to incompatible sleep schedules?,hostel,low,anonymised
+TKT-0167,I lost my hostel mess card; how do I get a duplicate issued?,hostel,low,synthetic
+TKT-0168,How do I apply for a research assistantship under a faculty project grant?,academics,low,synthetic
+TKT-0169,I need a weekend out-pass approved by the warden to go home for a family wedding.,hostel,medium,synthetic
+TKT-0170,The shower head in bathroom 3 of the fourth floor is blocked with mineral deposits.,hostel,high,synthetic
+TKT-0171,How can I access past year gate and semester question papers in the digital repository?,academics,low,synthetic
+TKT-0172,Can I obtain a provisional degree certificate immediately after final semester results?,administration,low,synthetic
+TKT-0173,Can I store my luggage in the hostel cloakroom during the winter break?,hostel,low,synthetic
+TKT-0174,There is no cold drinking water in the water dispenser on the third floor of Hostel 4.,hostel,medium,synthetic
+TKT-0175,Where do I submit the documents required for the national merit scholarship renewal?,administration,low,synthetic
+TKT-0176,The SSL handshake fails when our Python script queries the university open data API.,technical support,low,anonymised
+TKT-0177,"My attendance in Operating Systems is showing 72%, can I submit medical leave to cover it?",academics,low,synthetic
+TKT-0178,How do I register for campus transport bus route number 4 for the new term?,administration,low,anonymised
+TKT-0179,I need help recovering a corrupted Word document from a lab desktop crash.,technical support,high,anonymised
+TKT-0180,How do I reset my forgotten LMS password without visiting the IT helpdesk in person?,technical support,low,anonymised
+TKT-0181,What documents are required to obtain a character certificate from the dean's office?,administration,medium,anonymised
+TKT-0182,Where can I download the campus-licensed AutoCAD and SolidWorks installers?,technical support,low,synthetic
+TKT-0183,I need a certificate confirming my CGPA conversion percentage as per university norms.,administration,medium,synthetic
+TKT-0184,Where do graduating students pick up their convocation stoles and entry passes?,administration,low,anonymised
+TKT-0185,When can graduating students collect their original Class 10 and 12 certificates?,administration,low,anonymised
+TKT-0186,The smart board touch calibration in Classroom 102 is completely off.,technical support,medium,anonymised
+TKT-0187,Where is the download link for the campus-licensed Sophos antivirus client?,technical support,low,anonymised
+TKT-0188,How do I reset my Eduroam Wi-Fi password after changing my portal password?,technical support,low,synthetic
+TKT-0189,Till what time are food delivery riders allowed at the hostel main gate?,hostel,medium,synthetic
+TKT-0190,My student ID card barcode won't scan at the computer center attendance terminal.,technical support,medium,synthetic
+TKT-0191,The cupboard lock in Room 209 doesn't turn properly even with the key.,hostel,medium,synthetic
+TKT-0192,How long does it take to get the hostel caution deposit refunded after checkout?,hostel,medium,synthetic
+TKT-0193,Where do I submit the hardbound copy of my final year B.Tech capstone thesis?,academics,low,synthetic
+TKT-0194,The network cable in Cubicle 7 of the PhD lab has a broken plastic clip.,technical support,high,anonymised
+TKT-0195,My online quiz answers weren't saved when the LMS server went down mid-test.,technical support,low,synthetic
+TKT-0196,What is the grievance redressal procedure for administrative delays?,administration,low,synthetic
+TKT-0197,The scanner in the computer center produces black vertical streaks on every PDF.,technical support,medium,synthetic
+TKT-0198,The dining hall chairs are broken and there isn't enough seating during peak lunch hours.,hostel,high,synthetic
+TKT-0199,Can I get a temporary ID pass while my duplicate smart ID card is being printed?,administration,low,anonymised
+TKT-0200,The campus proxy server blocks npm install and pip downloads in the software lab.,technical support,medium,synthetic
+TKT-0201,Is attendance counted separately for lecture hours and tutorial hours?,academics,medium,anonymised
+TKT-0202,The housekeeping staff hasn't cleaned our wing's washrooms for two days.,hostel,medium,anonymised
+TKT-0203,Is SSH port 22 blocked on the student hostel Wi-Fi network?,technical support,high,synthetic
+TKT-0204,Is there a quiet zone designated on each floor of the hostel during exam month?,hostel,low,synthetic
+TKT-0205,Can I switch my project guide if my research topic has changed?,academics,low,synthetic
+TKT-0206,Are industrial visits counted toward mandatory academic credits?,academics,medium,synthetic
+TKT-0207,How do I map the shared network drive on macOS?,technical support,low,synthetic
+TKT-0208,Can my parents collect my original degree certificate with an authorization letter?,administration,medium,anonymised
+TKT-0209,What textbooks are stocked in the book bank for second-year Electronics students?,academics,medium,synthetic
+TKT-0210,The drinking water fountain near the hostel badminton court has low pressure.,hostel,medium,synthetic
+TKT-0211,How do I apply for a duplicate fee receipt for last academic year?,administration,low,synthetic
+TKT-0212,How do I apply for student health insurance coverage reimbursement after hospitalization?,administration,low,synthetic
+TKT-0213,Where do I get permission to put up posters on the campus notice boards for a club event?,administration,low,anonymised
+TKT-0214,Who is the course coordinator for Artificial Intelligence this term?,academics,medium,synthetic
+TKT-0215,Where is the accounts office located for collecting scholarship stipend cheques?,administration,low,synthetic
+TKT-0216,Who is the designated officer for verifying caste and income certificates for fee waiver?,administration,medium,synthetic
+TKT-0217,The elevator in the eight-story girls hostel is stuck on the fifth floor.,hostel,medium,synthetic
+TKT-0218,How do I apply for an alumni membership card after graduation?,administration,low,anonymised
+TKT-0219,My browser warns that the SSL certificate for the library catalog has expired.,technical support,medium,synthetic
+TKT-0220,My name is missing from the official list of eligible graduates for this year's convocation.,administration,medium,anonymised
+TKT-0221,How do I update my category from General to OBC-NCL after receiving a valid certificate?,administration,low,anonymised
+TKT-0222,Can an authorized family member collect my consolidated grade sheet on my behalf?,administration,medium,anonymised
+TKT-0223,How do I apply for five sealed copies of my official university transcripts?,administration,low,anonymised
+TKT-0224,What is the maximum number of credits a student can register for in one semester?,academics,low,anonymised
+TKT-0225,The mirror in the common washroom came loose and fell off the wall.,hostel,medium,anonymised
+TKT-0226,Who is the chief warden in charge of the newly constructed freshmen hostel?,hostel,low,synthetic
+TKT-0227,Where can I collect my original Class 12 mark sheets submitted during admission?,administration,low,synthetic
+TKT-0228,I need an official letter confirming my expected graduation date for a job offer.,administration,medium,anonymised
+TKT-0229,I need an official fee structure certificate for all four years of my degree program.,administration,medium,synthetic
+TKT-0230,Why am I not receiving automated OTPs from the student portal?,technical support,medium,anonymised
+TKT-0231,Single sign-on redirects to a blank white page when logging into the digital library.,technical support,low,synthetic
+TKT-0232,I missed my seminar presentation due to a family bereavement; how can I reschedule?,academics,low,synthetic
+TKT-0233,I will be vacating the hostel early for summer vacation; what is the checkout process?,hostel,low,synthetic
+TKT-0234,When is the last date for locking elective choices on the academic registration system?,academics,low,anonymised
+TKT-0235,I need to apply for a night-out pass to visit my relatives this weekend.,hostel,medium,synthetic
+TKT-0236,I need guidance on choosing between the Data Science and Cybersecurity tracks.,academics,medium,anonymised
+TKT-0237,The milk served at breakfast in the mess tasted sour this morning.,hostel,medium,synthetic
+TKT-0238,The ceiling fan in Room 402 of Boys Hostel Block C stopped working last night.,hostel,medium,anonymised
+TKT-0239,What is the procedure for obtaining an official transcript with sealed envelopes?,administration,low,synthetic
+TKT-0240,I want to enroll in the honors program; where is the application form?,academics,low,synthetic
+TKT-0241,Someone left wet clothes dripping on the balcony railing above our corridor.,hostel,medium,synthetic
+TKT-0242,I keep getting a 504 Gateway Timeout error when loading the student attendance ERP.,technical support,low,synthetic
+TKT-0243,Where do I get my railway concession voucher stamped before going to the station?,administration,low,anonymised
+TKT-0244,The study chair in Room 504 has a broken backrest.,hostel,high,synthetic
+TKT-0245,Our faculty advisor hasn't approved our course registration slots yet.,academics,medium,synthetic
+TKT-0246,I need a night-out pass for Saturday to attend an off-campus hackathon.,hostel,medium,synthetic
+TKT-0247,How do I export my timetable from the ERP portal into Google Calendar?,technical support,low,synthetic
+TKT-0248,Who do I email to report a clash between my minor course and core lab timing?,academics,low,synthetic
+TKT-0249,The syllabus PDF linked on the department page is from the 2022 curriculum.,academics,medium,synthetic
+TKT-0250,Can I take an extra backlog exam alongside my regular seventh-semester courses?,academics,low,anonymised
+TKT-0251,The mess snack counter ran out of tea and samosas within fifteen minutes.,hostel,medium,synthetic
+TKT-0252,The desktop monitor in Room 109 has dead pixels and horizontal green lines.,technical support,medium,synthetic
+TKT-0253,Zoom pro features are not enabled on my faculty-linked account.,technical support,medium,anonymised
+TKT-0254,The webcam attached to the podium PC in Room 205 is not detected.,technical support,medium,synthetic
+TKT-0255,How do I enable authenticator app 2FA instead of SMS codes for my college email?,technical support,low,synthetic
+TKT-0256,How do I register for the foreign language elective offered by the humanities school?,academics,low,synthetic
+TKT-0257,The barcode scanner at the library circulation desk isn't reading book tags.,technical support,medium,synthetic
+TKT-0258,The registrar's office asked for an affidavit regarding the gap year after Class 12.,administration,medium,anonymised
+TKT-0259,Is there a separate passing criterion for theory and lab in integrated courses?,academics,low,anonymised
+TKT-0260,How do I get permission to audit a PhD-level seminar on Deep Reinforcement Learning?,academics,low,anonymised
+TKT-0261,Where do I submit my signed internship completion certificate for credit evaluation?,academics,low,synthetic
+TKT-0262,When will the academic senate announce the revised grading policy?,academics,low,anonymised
+TKT-0263,How do I request a waiver of late fee charges due to a bank server outage?,administration,high,anonymised
+TKT-0264,My student account still shows as 'Alumni' instead of 'Active Postgraduate' on ERP.,technical support,medium,anonymised
+TKT-0265,Who do I contact if I fall sick at night and need transport to the campus clinic?,hostel,low,synthetic
+TKT-0266,Are make-up labs conducted at the end of the semester for missed experiments?,academics,medium,synthetic
+TKT-0267,What happens if a student fails the continuous internal assessment component?,academics,medium,synthetic
+TKT-0268,There is a spelling mistake in my father's name on my provisional degree certificate.,administration,medium,synthetic
+TKT-0269,Why does the campus Wi-Fi block torrent and cloud gaming ports?,technical support,medium,anonymised
+TKT-0270,My convocation degree certificate has an incorrect specialization title printed on it.,administration,medium,anonymised
+TKT-0271,Where do I submit my anti-ragging affidavit signed by my parents?,administration,low,anonymised
+TKT-0272,I want to request a refund of my caution deposit after completing my degree.,administration,medium,synthetic
+TKT-0273,Can final-year students stay in the hostel for an extra week after exams for placements?,hostel,medium,anonymised
+TKT-0274,I want to challenge a question with an incorrect answer key in the mid-term quiz.,academics,medium,anonymised
+TKT-0275,Who handles pest control requests for bedbugs or ants in hostel rooms?,hostel,low,anonymised
+TKT-0276,How do I check my cumulative credit audit before graduation?,academics,low,synthetic
+TKT-0277,The barcode reader at the library self-checkout kiosk isn't scanning book ISBNs.,technical support,medium,anonymised
+TKT-0278,The water cooler filter in Block A hasn't been serviced in months.,hostel,medium,anonymised
+TKT-0279,Can I drop an open elective course after the add/drop window has closed?,academics,low,anonymised
+TKT-0280,I locked my room key inside by mistake; please send the caretaker with the master key.,hostel,high,anonymised
+TKT-0281,Is there a tailoring or ironing service operating inside the hostel premises?,hostel,low,synthetic
+TKT-0282,What is the procedure for appealing against an unfair practice booking in an exam?,academics,low,anonymised
+TKT-0283,Can I take a reading course under a professor if an elective isn't offered this term?,academics,low,anonymised
+TKT-0284,Are coolers or pedestal fans allowed in non-AC hostel rooms during May and June?,hostel,medium,synthetic
+TKT-0285,How do I request a mattress replacement in my hostel room?,hostel,low,anonymised
+TKT-0286,The live streaming link for the convocation ceremony is buffering continuously.,technical support,medium,synthetic
+TKT-0287,I need an official enrollment verification letter for my Schengen visa application.,administration,medium,anonymised
+TKT-0288,When will the department release the list of thesis supervisors and available topics?,academics,low,anonymised
+TKT-0289,My migration certificate hasn't been issued yet even though I applied two weeks ago.,administration,medium,anonymised
+TKT-0290,The lab exam schedule for Digital Signal Processing overlaps with my Database Systems test.,academics,medium,anonymised
+TKT-0291,The tap in washbasin 1 drips continuously all night.,hostel,medium,anonymised
+TKT-0292,How do I register for a lifetime alumni ID card after graduating?,administration,low,anonymised
+TKT-0293,The flush tank in washroom number 4 is continuously running and wasting water.,hostel,medium,anonymised
+TKT-0294,The Wi-Fi router in the cafeteria needs a reboot as devices get stuck obtaining IP.,technical support,medium,synthetic
+TKT-0295,Can the mess committee include more fruit and protein options at breakfast?,hostel,medium,anonymised
+TKT-0296,I want to opt out of the non-veg mess plan starting next month.,hostel,medium,synthetic
+TKT-0297,How long does it take to process a duplicate student ID card after losing the original?,administration,medium,anonymised
+TKT-0298,The grade card shows an F grade even though I scored well in both internals and finals.,academics,medium,synthetic
+TKT-0299,Are food delivery apps allowed up to the hostel gate at night?,hostel,medium,synthetic
+TKT-0300,How do I claim a mess fee refund for the two weeks I was away on medical leave?,hostel,low,anonymised
+TKT-0301,I have a schedule conflict between two elective exams on the same day.,academics,medium,synthetic
+TKT-0302,The Moodle assignment upload page freezes whenever I attach a ZIP file over 10MB.,technical support,high,anonymised
+TKT-0303,Where is the dispatch section where outgoing official transcripts are couriered?,administration,low,synthetic
+TKT-0304,Who approves student club bank account opening letters?,administration,low,anonymised
+TKT-0305,The dual projectors in the main conference hall are displaying distorted aspect ratios.,technical support,medium,anonymised
+TKT-0306,What is the hostel checkout checklist required before leaving for summer vacation?,hostel,low,synthetic
+TKT-0307,The dining tables in the mess hall need proper sanitizing after meals.,hostel,medium,synthetic
+TKT-0308,What documents are needed to issue a character and conduct certificate?,administration,medium,anonymised
+TKT-0309,How do I report a missing pair of shoes from the hostel corridor shoe rack?,hostel,low,synthetic
+TKT-0310,I need permission from the Head of Department to attend a conference during exam week.,academics,medium,anonymised
+TKT-0311,How do I obtain a transfer certificate if I am withdrawing my admission?,administration,low,synthetic
+TKT-0312,I need a bonafide certificate to apply for an educational loan at the bank.,administration,medium,anonymised
+TKT-0313,My education loan NEFT transfer was sent to the university account yesterday; please confirm receipt.,administration,medium,anonymised
+TKT-0314,The online feedback form on the ERP portal throws a JavaScript validation error.,technical support,medium,anonymised
+TKT-0315,The treadmill in the hostel fitness room is making a squeaking noise.,hostel,medium,anonymised
+TKT-0316,The biometric attendance machine at the main hostel gate is not scanning my fingerprint.,hostel,medium,anonymised
+TKT-0317,How do I configure OpenVPN to access the university's internal research server from home?,technical support,low,synthetic
+TKT-0318,My institutional Zoom account limits meetings to 40 minutes instead of pro access.,technical support,medium,synthetic
+TKT-0319,One of the monitors in the CAD lab has a flickering pink tint.,technical support,medium,anonymised
+TKT-0320,I need to update my permanent home address and guardian mobile number in university records.,administration,medium,synthetic
+TKT-0321,I need a certificate stating my conduct and discipline record during my stay at the university.,administration,medium,synthetic
+TKT-0322,How do I register for NPTEL credit transfer courses approved by the board of studies?,academics,low,synthetic
+TKT-0323,What is the penalty for submitting original qualifying exam certificates after the deadline?,administration,low,synthetic
+TKT-0324,The Ethernet switch in Lab 4 has a blinking amber fault light and no ports work.,technical support,medium,anonymised
+TKT-0325,The online exam browser froze midway through my mock test.,technical support,high,anonymised
+TKT-0326,Can we request extra rotis or curd in the mess menu during summer?,hostel,medium,anonymised
+TKT-0327,Where can I download the official academic calendar in iCal format?,academics,low,synthetic
+TKT-0328,Is a summer internship mandatory for third-year Computer Science students?,academics,medium,anonymised
+TKT-0329,My student Wi-Fi login says 'Maximum simultaneous devices reached' even after logging out.,technical support,medium,synthetic
+TKT-0330,I need to extend my approved leave pass by two days because my return train was cancelled.,hostel,medium,anonymised
+TKT-0331,The online quiz platform logged me out mid-attempt during the DBMS assessment.,academics,medium,synthetic
+TKT-0332,How do I check the status of my hostel room repair ticket?,hostel,low,synthetic
+TKT-0333,Do I need warden permission to keep a bicycle in the hostel parking shed?,hostel,medium,anonymised
+TKT-0334,The ERP mobile app notification badge won't clear even after reading all alerts.,technical support,medium,anonymised
+TKT-0335,How do I update my IFSC code and bank account number for receiving fellowship stipends?,administration,low,synthetic
+TKT-0336,Is there an orientation session for choosing specializations in the third year?,academics,low,synthetic
+TKT-0337,How many guests can a resident sign into the hostel visitor register at one time?,hostel,medium,anonymised
+TKT-0338,The reading material uploaded by the professor for Module 4 is incomplete.,academics,medium,anonymised
+TKT-0339,How many elective credits are mandatory to complete a minor specialization in AI?,academics,medium,synthetic
+TKT-0340,My room key broke inside the lock; please send a carpenter urgently.,hostel,high,synthetic
+TKT-0341,Is attendance mandatory for seminar and soft-skills workshops?,academics,medium,anonymised
+TKT-0342,My student ERP login is suspended after entering the wrong password three times.,technical support,medium,synthetic
+TKT-0343,How do I file a formal administrative grievance regarding delayed document issuance?,administration,low,synthetic
+TKT-0344,How do I get my provisional certificate translated or issued in English?,administration,low,synthetic
+TKT-0345,How do I mount the NFS shared dataset storage on the AI lab Linux servers?,technical support,low,anonymised
+TKT-0346,Our lab instructor requires every student to run code on the Linux lab machines.,academics,medium,anonymised
+TKT-0347,Which counter in the administrative block handles scholarship disbursement queries?,administration,low,anonymised
+TKT-0348,How do I register my two-wheeler for a campus parking sticker?,administration,low,anonymised
+TKT-0349,"The deadline for submitting the final year capstone project abstract is tomorrow, where do I upload it?",academics,high,synthetic
+TKT-0350,The HDMI splitter in the auditorium isn't mirroring onto the side screens.,technical support,medium,anonymised
+TKT-0351,My smart ID card fails to tap in at the library RFID entrance gate.,technical support,medium,synthetic
+TKT-0352,I need a recommendation letter from my course professor for a fellowship application.,academics,medium,anonymised
+TKT-0353,The fee payment receipt PDF generated by the portal won't open in Adobe Reader.,technical support,medium,synthetic
+TKT-0354,Who approves external research internship requests during an active academic semester?,academics,low,synthetic
+TKT-0355,There is a beehive forming outside the window of Room 418.,hostel,medium,synthetic
+TKT-0356,"My student email shows a warning that my password expires in 24 hours, but the link is broken.",technical support,high,synthetic
+TKT-0357,I want to switch from the regular mess plan to the Jain vegetarian mess menu.,hostel,medium,synthetic
+TKT-0358,I need static IP whitelisting for deploying a test server for my final year project.,technical support,medium,synthetic
+TKT-0359,How long does it take for grade improvement exam results to be declared?,academics,medium,anonymised
+TKT-0360,The corridor floor near the washrooms is slippery because of an overflowing tap.,hostel,high,synthetic
+TKT-0361,Who grants permission to set up sponsor stalls on campus during the cultural festival?,administration,low,synthetic
+TKT-0362,What is the procedure for dropping a backlog subject and re-registering next semester?,academics,low,synthetic
+TKT-0363,The geyser switch in our bathroom is tripped and won't turn back on.,hostel,medium,anonymised
+TKT-0364,The main switchboard in Room 308 smells like burning plastic.,hostel,high,anonymised
+TKT-0365,The power socket near my bed is loose and sparking when I plug in my charger.,hostel,high,anonymised
+TKT-0366,Our instructor cancelled today's compiler design lecture; when is the makeup class?,academics,low,synthetic
+TKT-0367,Can I pay my annual hostel and tuition fees in two installments?,administration,low,anonymised
+TKT-0368,The corridor lights on the fourth floor are completely fused.,hostel,medium,synthetic
+TKT-0369,Where do I submit my signed declaration form for convocation attendance?,administration,low,synthetic
+TKT-0370,The mess food quality during dinner yesterday was undercooked and cold.,hostel,medium,synthetic
+TKT-0371,The air conditioner in the server room is leaking near the network switch rack.,technical support,medium,anonymised
+TKT-0372,I need a bonafide student certificate stamped by the registrar for my education loan.,administration,medium,synthetic
+TKT-0373,The assignment submission portal for Artificial Intelligence closes at midnight tonight.,academics,high,synthetic
+TKT-0374,Our lab instructor asked us to submit the GitHub repository link along with the report.,academics,medium,synthetic
+TKT-0375,What is the procedure for applying for a semester break due to health reasons?,academics,low,anonymised
+TKT-0376,What is the procedure for verifying my degree authenticity for an employer?,administration,low,anonymised
+TKT-0377,Can IT install Docker Desktop and WSL2 on the machines in the Cloud Computing Lab?,technical support,low,anonymised
+TKT-0378,How long does WES electronic transcript verification take from the registrar's office?,administration,medium,synthetic
+TKT-0379,How do I file a complaint about poor cleanliness in the mess kitchen area?,hostel,low,synthetic
+TKT-0380,My attendance percentage dropped after the faculty updated last week's lab roster.,academics,medium,anonymised
+TKT-0381,My university LinkedIn Learning subscription isn't linking with my student email.,technical support,medium,anonymised
+TKT-0382,The LMS portal is not letting me upload my 15MB PDF assignment file.,technical support,medium,anonymised
+TKT-0383,I need a duplicate copy of my admission offer letter from 2025.,administration,medium,synthetic
+TKT-0384,Where do I report a lost university ID card before applying for a new one?,administration,low,anonymised
+TKT-0385,Students in the room next door are playing loud speakers past midnight.,hostel,medium,anonymised
+TKT-0386,Can we reserve the hostel TV room to screen the cricket world cup final?,hostel,medium,anonymised
+TKT-0387,Is there a minimum CGPA cutoff to register for thesis-track research projects?,academics,low,anonymised
+TKT-0388,I accidentally selected the wrong lab batch during online slot booking.,academics,medium,anonymised
+TKT-0389,The lecture capture video uploaded to Panopto has out-of-sync audio.,technical support,medium,anonymised
+TKT-0390,When do the supplementary exams for backlog courses take place?,academics,low,synthetic
+TKT-0391,Can IT enable port forwarding for our IoT sensor gateway on the research VLAN?,technical support,low,synthetic
+TKT-0392,I need a sponsorship authorization letter signed by the Dean of Student Affairs.,administration,medium,synthetic
+TKT-0393,Can I get a certified duplicate copy of my consolidated mark sheet?,administration,low,anonymised
+TKT-0394,My institutional Google Workspace account lost access to Google Colab Pro features.,technical support,medium,synthetic
+TKT-0395,Where can I collect my graded lab notebooks from last semester?,academics,low,synthetic
+TKT-0396,What documents are required to condone an attendance shortage caused by medical leave?,academics,medium,synthetic
+TKT-0397,How do I sync my academic timetable feed URL with Apple Calendar?,technical support,low,anonymised
+TKT-0398,Where do I submit my signed project synopsis to the department research committee?,academics,low,anonymised
+TKT-0399,My tutorial attendance was marked absent even though I submitted the worksheet in class.,academics,medium,synthetic
+TKT-0400,Where do I submit a maintenance request for a broken study table drawer?,hostel,high,synthetic
+TKT-0401,When will the new menu voted on by the mess committee be implemented?,hostel,low,anonymised
+TKT-0402,Where is the venue for tomorrow's viva voce examination for Computer Graphics?,academics,low,anonymised
+TKT-0403,Can I change my capstone project partner after the first review?,academics,low,synthetic
+TKT-0404,How do I install Eduroam Wi-Fi configuration profiles on Linux Mint?,technical support,low,anonymised
+TKT-0405,I need guidance from the academic counseling cell regarding low SGPA probation rules.,academics,medium,synthetic
+TKT-0406,Is the administrative block open on second Saturdays for document verification?,administration,medium,anonymised
+TKT-0407,How do I request a certificate of rank and percentile from the registrar's office?,administration,low,anonymised
+TKT-0408,How do I claim a refund of my refundable caution money after completing my degree?,administration,low,synthetic
+TKT-0409,I accidentally deleted an important folder from my university Google Drive.,technical support,medium,synthetic
+TKT-0410,My newly issued university email address has a typo in my last name.,technical support,medium,synthetic
+TKT-0411,The video conferencing camera in the boardroom isn't panning or zooming.,technical support,medium,anonymised
+TKT-0412,Can sick students request khichdi or boiled food to be delivered from the mess?,hostel,medium,synthetic
+TKT-0413,I accidentally locked my keys and phone inside my room.,hostel,high,anonymised
+TKT-0414,The mirror above the washbasin in Room 220 has black spots and is peeling.,hostel,medium,anonymised
+TKT-0415,My tuition fee cheque was returned due to a signature mismatch; how do I re-submit?,administration,low,anonymised
+TKT-0416,The podium PC in Lecture Hall 6 is missing VLC media player and PDF viewer software.,technical support,medium,anonymised
+TKT-0417,My scholarship renewal form requires the registrar's digital signature and seal.,administration,medium,synthetic
+TKT-0418,Can the IT team install Python 3.12 and PyTorch on all systems in the AI Lab?,technical support,medium,anonymised
+TKT-0419,When will the supplementary examination registration portal open for failed courses?,academics,low,anonymised
+TKT-0420,I need early morning gate pass approval from the warden to catch a 6 AM train.,hostel,medium,synthetic
+TKT-0421,How do I apply for a hostel fee waiver or installment plan?,hostel,low,synthetic
+TKT-0422,Who signs the bonafide certificate required for applying for a student metro card?,administration,low,anonymised
+TKT-0423,I need admin rights temporarily on lab PC-08 to install a device driver.,technical support,medium,synthetic
+TKT-0424,The desktop computer at workstation 14 in Lab 2 won't boot past the BIOS screen.,technical support,medium,synthetic
+TKT-0425,The projector bulb in Lecture Hall 2 is very dim and unreadable with lights on.,technical support,medium,anonymised
+TKT-0426,What is the deadline for submitting original transfer certificates for newly admitted students?,administration,low,synthetic
+TKT-0427,Are previous years' question papers for Thermodynamics available in the digital library?,academics,medium,anonymised
+TKT-0428,Can the lab administrator install CUDA 12 and PyTorch on the AI lab workstations?,technical support,medium,synthetic
+TKT-0429,I forgot my university email password and the recovery link isn't arriving.,technical support,medium,anonymised
+TKT-0430,Can students cook instant noodles in the common pantry area of the hostel?,hostel,medium,synthetic
+TKT-0431,How do I update my photograph on the university's permanent student record?,administration,low,anonymised
+TKT-0432,How do I update my emergency parent contact number in the hostel warden register?,hostel,high,synthetic
+TKT-0433,Our instructor hasn't graded the mid-semester programming assignments yet.,academics,medium,synthetic
+TKT-0434,When will the hall tickets for the backlog examinations be available for download?,academics,low,anonymised
+TKT-0435,Can I pay my semester fees via demand draft at the administrative cash counter?,administration,low,synthetic
+TKT-0436,My bank loan disbursement cheque was delivered to the accounts section yesterday.,administration,medium,anonymised
+TKT-0437,What is the procedure for requesting a scribe for an exam due to a fractured wrist?,academics,low,synthetic
+TKT-0438,The mattress provided in my newly allotted room is torn and sagging.,hostel,medium,synthetic
+TKT-0439,My courier package was delivered to the hostel security desk; how do I claim it?,hostel,low,synthetic
+TKT-0440,My practical lab record wasn't graded because I submitted it a day after the deadline.,academics,medium,anonymised
+TKT-0441,Can I transfer credits earned during a semester abroad exchange program?,academics,low,anonymised
+TKT-0442,I need an official Medium of Instruction certificate in English for university applications.,administration,medium,synthetic
+TKT-0443,What is the procedure for credit transfer from an NPTEL online certification course?,academics,low,synthetic
+TKT-0444,Why is packet loss over 30% on the fifth-floor academic wing Wi-Fi?,technical support,medium,synthetic
+TKT-0445,Can I request an early exam date if my final exam clashes with a national competitive test?,academics,low,anonymised
+TKT-0446,Mosquitoes and insects are entering through the broken window mesh in our hostel room.,hostel,high,synthetic
+TKT-0447,I need an official letter verifying that the university is UGC-recognized.,administration,medium,anonymised
+TKT-0448,What is the passing threshold for the external theory examination?,academics,low,synthetic
+TKT-0449,What is the penalty for returning to the hostel after curfew without an approved gate pass?,hostel,low,synthetic
+TKT-0450,The wall power outlet near my bed is loose and doesn't hold a plug properly.,hostel,medium,synthetic
+TKT-0451,How do I apply for academic leave to represent the university at a national hackathon?,academics,low,anonymised
+TKT-0452,Can I drop a course after the mid-semester exam without getting a fail grade?,academics,low,synthetic
+TKT-0453,How can student clubs apply for annual budget funding from the Dean of Student Welfare?,administration,medium,anonymised
+TKT-0454,I need a static IP address assigned to our lab's Raspberry Pi cluster.,technical support,medium,anonymised
+TKT-0455,What happens if someone fails the lab component but passes the theory exam?,academics,medium,synthetic
+TKT-0456,I accidentally paid the exam fee twice; how do I claim a refund for the duplicate transaction?,administration,low,anonymised
+TKT-0457,The gymnasium equipment in the hostel recreation room needs maintenance.,hostel,medium,anonymised
+TKT-0458,What is the minimum attendance percentage required to sit for the end-semester theory exam?,academics,low,synthetic
+TKT-0459,How do I check which core courses are prerequisites for Natural Language Processing?,academics,low,anonymised
+TKT-0460,I need a final no-dues clearance certificate from accounts and administration before graduation.,administration,medium,synthetic
+TKT-0461,There aren't enough plates and spoons in the mess hall during peak dinner rush.,hostel,medium,anonymised
+TKT-0462,Why is SSH and Git push over port 22 blocked on the campus guest Wi-Fi?,technical support,high,anonymised
+TKT-0463,Where do we collect admit cards and hall tickets for the upcoming semester exams?,academics,low,anonymised
+TKT-0464,The UPS battery backup under Workstation 4 in Lab 3 is beeping continuously.,technical support,medium,synthetic
+TKT-0465,How do I enroll in the peer tutoring program for first-year programming?,academics,low,synthetic
+TKT-0466,Can I swap rooms mutually with a friend from the same batch and block?,hostel,low,synthetic
+TKT-0467,Can I change my roommate next semester if we have incompatible study habits?,hostel,low,anonymised
+TKT-0468,Accessing the internal grade portal gives an 'Access Denied from External IP' error.,technical support,medium,synthetic
+TKT-0469,When does the add and drop period end for newly registered courses?,academics,low,anonymised
+TKT-0470,My allotted room didn't have a mattress or pillow when I checked in today.,hostel,low,anonymised
+TKT-0471,Our class representative needs the exam schedule PDF for the fifth-semester batch.,academics,medium,synthetic
+TKT-0472,My date of birth is recorded incorrectly in the admission database.,administration,medium,synthetic
+TKT-0473,Can I switch from a three-seater room to a two-seater room mid-semester?,hostel,low,synthetic
+TKT-0474,My lab partner dropped the course; can I complete the remaining experiments solo?,academics,low,anonymised
+TKT-0475,Are classes held on Saturdays during the condensed summer semester?,academics,medium,anonymised
+TKT-0476,When is the deadline to apply for hostel accommodation for the next academic year?,hostel,low,anonymised
+TKT-0477,The tube light in my study corner has been flickering for three days.,hostel,medium,anonymised
+TKT-0478,Can I borrow a USB-C to HDMI dongle from the AV support desk for my seminar?,technical support,low,synthetic
+TKT-0479,I missed my quiz in Digital Logic Design due to participating in an inter-college hackathon.,academics,medium,synthetic
+TKT-0480,How long does the examination cell take to publish re-evaluation results?,academics,medium,anonymised
+TKT-0481,How do I configure the Eduroam network on my Ubuntu laptop?,technical support,low,synthetic
+TKT-0482,How do I connect to the university VPN to access the internal GPU cluster?,technical support,low,anonymised
+TKT-0483,How many grace marks can be awarded to pass a single subject in the final semester?,academics,medium,anonymised
+TKT-0484,When will the provisional list of academic gold medalists and rank holders be announced?,academics,low,synthetic
+TKT-0485,How do I register my new laptop's MAC address on the hostel network portal?,technical support,low,synthetic
+TKT-0486,The geyser in our bathroom takes over an hour to heat water.,hostel,medium,synthetic
+TKT-0487,My MATLAB campus license key fails activation with an 'HostID mismatch' error.,technical support,medium,anonymised
+TKT-0488,The emergency exit staircase door on the second floor is locked with a padlock.,hostel,high,synthetic
+TKT-0489,How do I get my semester mark sheets attested for WES credential evaluation?,administration,low,synthetic
+TKT-0490,I accidentally registered for the wrong slot in Object-Oriented Programming.,academics,medium,anonymised
+TKT-0491,I'm getting an 'Unauthorized IP' message when accessing the exam results server.,technical support,low,anonymised
+TKT-0492,The shoe rack outside Room 214 was damaged during corridor cleaning.,hostel,medium,synthetic
+TKT-0493,My sibling tuition fee discount wasn't reflected in this semester's fee invoice.,administration,medium,anonymised
+TKT-0494,Workstation PC-09 in the Computer Vision Lab crashes with a blue screen on startup.,technical support,high,synthetic
+TKT-0495,The curtain rod in Room 212 broke down this morning.,hostel,medium,synthetic
+TKT-0496,How many credits do I need to complete in the sixth semester?,academics,medium,anonymised
+TKT-0497,Can I audit a course from the Humanities department without taking the final exam?,academics,low,synthetic
+TKT-0498,The Ethernet port in Room 312 of Boys Hostel A has no link light.,technical support,medium,anonymised
+TKT-0499,The touchscreen kiosk outside the academic block is frozen on the screensaver.,technical support,medium,synthetic
+TKT-0500,Can IT create a shared Google Drive folder for our university robotics club?,technical support,low,synthetic
+TKT-0501,The accounts portal shows an outstanding library fine that I already paid in cash.,administration,medium,synthetic
+TKT-0502,The live stream for the annual tech fest keynote keeps buffering at 360p.,technical support,medium,synthetic
+TKT-0503,Where do I submit parental consent forms for the upcoming industrial field trip?,administration,low,synthetic
+TKT-0504,My university Gmail storage is at 99% capacity; how do I request extra quota?,technical support,low,synthetic
+TKT-0505,How can I download the GST invoice for the tuition fee paid this academic year?,administration,low,synthetic
+TKT-0506,My scholarship status on the national portal says 'Pending at Institute Level'.,administration,medium,synthetic
+TKT-0507,The convocation registration form is asking for a convocation fee receipt number.,administration,medium,anonymised
+TKT-0508,Who do I contact in the accounts department to reconcile an unallocated wire transfer?,administration,low,synthetic
+TKT-0509,The seating arrangement for tomorrow's exam hasn't been posted on the notice board.,academics,high,synthetic
+TKT-0510,I accidentally overwrote a file on my university home directory; is there a daily backup?,technical support,low,synthetic
+TKT-0511,I want to update my permanent residential address and parent's phone number in official records.,administration,medium,synthetic
+TKT-0512,The guest lecture on Cloud Computing clashes with our regular afternoon lab session.,academics,medium,anonymised
+TKT-0513,My roommate moved out; will another student be assigned to the vacant bed?,hostel,medium,anonymised
+TKT-0514,Which reference textbooks are recommended for the Machine Learning elective this semester?,academics,low,anonymised
+TKT-0515,How do I obtain an official copy of the university's academic ordinance?,administration,low,synthetic
+TKT-0516,How do I update my emergency contact details in the central registrar database?,administration,high,synthetic
+TKT-0517,I need permission from the hostel office to bring a mini-fridge for storing insulin.,hostel,medium,synthetic
+TKT-0518,The lab manual for Microcontrollers has broken circuit diagrams on page twelve.,academics,high,synthetic
+TKT-0519,I need port 5000 opened on the lab firewall to demo our Flask web app.,technical support,medium,anonymised
+TKT-0520,The video recording of yesterday's online lecture has no sound on the LMS.,technical support,medium,anonymised
+TKT-0521,Someone parked their bicycle blocking the emergency exit of Block A.,hostel,high,anonymised
+TKT-0522,The microphone jack on the podium PC in Room 401 isn't picking up audio.,technical support,medium,anonymised
+TKT-0523,There is a stray dog sleeping inside the ground-floor lobby of Boys Hostel 2.,hostel,medium,synthetic
+TKT-0524,Can I take an online NPTEL course to fulfill my humanities elective requirement?,academics,low,synthetic
+TKT-0525,The biometric reader outside the innovation lab isn't responding.,technical support,medium,anonymised
+TKT-0526,When will the academic calendar for the upcoming winter semester be released?,academics,low,anonymised
+TKT-0527,How do I apply for a refund of the admission seat booking fee after withdrawal?,administration,low,anonymised
+TKT-0528,When is the final presentation scheduled for summer internship credits?,academics,low,synthetic
+TKT-0529,Where do I collect my bedding kit after paying the hostel amenities fee?,hostel,low,anonymised
+TKT-0530,What is the procedure for requesting an official name correction in the alumni directory?,administration,low,anonymised
+TKT-0531,Who verifies EWS and merit-cum-means scholarship applications in the admin block?,administration,low,synthetic
+TKT-0532,Where do I pay the convocation registration and alumni association fee?,administration,low,synthetic
+TKT-0533,The mosquito mesh on my balcony window is ripped and needs replacement.,hostel,medium,synthetic
+TKT-0534,Where do I renew my university shuttle bus pass for the upcoming semester?,administration,low,anonymised
+TKT-0535,How do I file a claim under the mandatory student group medical insurance policy?,administration,low,anonymised
+TKT-0536,I didn't receive a confirmation SMS after submitting my online gate pass.,hostel,medium,synthetic
+TKT-0537,Where do I submit my parent's income affidavit for the tuition fee remission scheme?,administration,low,synthetic
+TKT-0538,Can I request permission from the finance office to pay my tuition fee in two parts?,administration,low,synthetic
+TKT-0539,"I paid the convocation fee online, but my status still says 'Payment Pending'.",administration,medium,anonymised
+TKT-0540,What is the security deposit refund timeline after vacating the hostel?,hostel,low,synthetic
+TKT-0541,I need a copy of my signed admission agreement from the registrar's archives.,administration,medium,anonymised
+TKT-0542,How do I update my bank account details for receiving research assistantship stipends?,administration,low,anonymised
+TKT-0543,My official university email address has a spelling error in my first name.,technical support,medium,synthetic
+TKT-0544,What are the proxy host and port settings required for using Git in the computer lab?,technical support,low,anonymised
+TKT-0545,Are the registrar and accounts offices open on Saturdays for fee payments?,administration,medium,anonymised
+TKT-0546,I am unable to view my downloaded fee receipt because the PDF appears corrupted.,technical support,high,synthetic
+TKT-0547,Where can I find the format for writing the summer internship dissertation report?,academics,low,anonymised
+TKT-0548,I need a letter from the accounts section confirming zero pending fee dues.,administration,medium,synthetic
+TKT-0549,My student email alias isn't forwarding messages to my primary inbox.,technical support,medium,synthetic
+TKT-0550,Is luggage storage available in the hostel basement during the summer break?,hostel,medium,synthetic
+TKT-0551,How do I recharge my prepaid laundry token for the hostel washing machines?,hostel,high,anonymised
+TKT-0552,My tuition fee demand draft was rejected due to an incorrect payee name.,administration,medium,anonymised
+TKT-0553,My student ID card NFC chip isn't working at the computer center turnstiles.,technical support,medium,anonymised
+TKT-0554,The course registration portal timed out right when I clicked submit.,technical support,low,synthetic
+TKT-0555,I am vacating my hostel room early after exams; who signs my room clearance slip?,hostel,low,synthetic
+TKT-0556,Who is the nodal officer for national education loan portal verifications?,administration,low,anonymised
+TKT-0557,Can we celebrate a birthday briefly in the common TV lounge without disturbing others?,hostel,medium,anonymised
+TKT-0558,How do I download a tax-compliant fee receipt showing the GST breakup?,administration,low,anonymised
+TKT-0559,The scanner attached to the library workstation isn't detected by Windows.,technical support,medium,anonymised
+TKT-0560,What is the fine for losing a campus parking permit?,administration,low,anonymised
+TKT-0561,How do I connect to the campus IRC or Matrix chat server using my student credentials?,technical support,low,synthetic
+TKT-0562,There is loud music playing from the adjacent room past quiet hours.,hostel,medium,anonymised
+TKT-0563,What are the guest room charges per night for visiting parents at the hostel?,hostel,low,anonymised
+TKT-0564,What is the revaluation fee per subject for challenging end-semester exam marks?,academics,low,synthetic
+TKT-0565,Our professor asked us to form groups of four for the Machine Learning term paper.,academics,medium,anonymised
+TKT-0566,Why am I getting a '403 Forbidden' error when opening the syllabus repository?,technical support,low,anonymised
+TKT-0567,The Windows license on workstation 12 in Lab 5 expired yesterday.,technical support,medium,synthetic
+TKT-0568,I am getting a 'Session Expired' loop whenever I try to download my hall ticket.,technical support,low,anonymised
+TKT-0569,Where can I find the academic calendar showing dates for convocation and semester breaks?,academics,low,anonymised
+TKT-0570,Are classes suspended during the annual technical symposium week?,academics,medium,synthetic
+TKT-0571,Damp patches and peeling paint have appeared on the wall behind my hostel wardrobe.,hostel,medium,synthetic
+TKT-0572,I didn't receive my room allotment slip even after paying the hostel fee.,hostel,medium,synthetic
+TKT-0573,The trackpad on the loaner laptop from the IT desk isn't clicking properly.,technical support,medium,anonymised
+TKT-0574,I need an official No Objection Certificate (NOC) from the registrar for a summer internship.,administration,medium,anonymised
+TKT-0575,How do I set up institutional email on the Apple Mail app using IMAP/SMTP?,technical support,low,synthetic
+TKT-0576,The window latch in Room 102 is broken so the window won't stay shut.,hostel,high,anonymised
+TKT-0577,My university email inbox is full; can my storage quota be increased?,technical support,medium,anonymised
+TKT-0578,My scholarship disbursement is on hold due to an Aadhaar-bank seeding mismatch.,administration,medium,anonymised
+TKT-0579,How do I connect my Ubuntu workstation to the department's network printer?,technical support,low,anonymised
+TKT-0580,How do I correct a typo in my permanent address on my provisional certificate?,administration,low,anonymised
+TKT-0581,The LMS mobile app refuses to download lecture PDFs when connected to Eduroam.,technical support,low,synthetic
+TKT-0582,My attendance record hasn't synced after switching from Section A to Section B.,academics,medium,anonymised
+TKT-0583,The dustbin in our wing hasn't been cleared since Friday.,hostel,medium,synthetic
+TKT-0584,My seminar topic was rejected; when is the deadline to propose a revised title?,academics,low,anonymised
+TKT-0585,What are the curfew timings for first-year students on weekdays?,hostel,medium,synthetic
+TKT-0586,How do I book the main auditorium for our annual cultural fest?,administration,low,anonymised
+TKT-0587,How do I get my degree certificate apostilled or attested by the registrar?,administration,low,anonymised
+TKT-0588,Can IT help recover unsaved code after a sudden power outage in Lab 3?,technical support,high,synthetic
+TKT-0589,My bank requires a tripartite agreement signed by the university registrar for my loan.,administration,medium,synthetic
+TKT-0590,Is there a penalty for late submission of the Embedded Systems assignment?,academics,low,anonymised
+TKT-0591,Where can I check the seating plan and room number for tomorrow's morning exam?,academics,low,synthetic
+TKT-0592,Can final-year students opt for an industry project instead of an on-campus thesis?,academics,medium,anonymised
+TKT-0593,The wooden cot in my newly assigned room has a broken slat and wobbles badly.,hostel,high,synthetic
+TKT-0594,The projector in Lecture Hall 4 is not detecting HDMI input from my laptop.,technical support,medium,synthetic
+TKT-0595,The attendance app crashes immediately on Android 15 after the latest update.,technical support,high,anonymised
+TKT-0596,Which lab room is allotted for the morning batch of Microprocessors?,academics,low,synthetic
+TKT-0597,"I paid my hostel accommodation fee, but my room number hasn't been allotted yet.",hostel,medium,anonymised
+TKT-0598,Can I switch my open elective from Financial Accounting to Introduction to Psychology?,academics,low,synthetic
+TKT-0599,Can two roommates apply for a mutual room swap within the same hostel block?,hostel,medium,synthetic
+TKT-0600,What is the replacement charge for a lost campus parking pass?,administration,low,synthetic
+TKT-0601,I need an official attendance and enrollment verification letter for my internship sponsor.,administration,medium,synthetic
+TKT-0602,All staircase lights between the second and third floors of Block B are fused.,hostel,medium,anonymised
+TKT-0603,The auto-grading script on the coding portal is stuck in 'Queued' status.,technical support,medium,anonymised
+TKT-0604,The firewall is blocking outbound SMTP connections for our software engineering project.,technical support,medium,anonymised
+TKT-0605,What is the fine for late registration on the administrative portal after the deadline?,administration,low,anonymised
+TKT-0606,Can I request an extension on the thesis draft deadline due to lab equipment downtime?,academics,low,synthetic
+TKT-0607,Where do I apply for a campus gate pass for a vendor delivering event equipment?,administration,low,synthetic
+TKT-0608,The biometric attendance sync software on the lab server hasn't updated today's logs.,technical support,medium,anonymised
+TKT-0609,What documents are needed to apply for a duplicate migration certificate?,administration,medium,synthetic
+TKT-0610,How do I install the campus root SSL certificate on Android so Eduroam connects?,technical support,low,anonymised
+TKT-0611,My hostel room door latch is jammed and I cannot lock the room from outside.,hostel,medium,anonymised
+TKT-0612,My student insurance card hasn't been issued yet; whom should I contact in admin?,administration,low,synthetic
+TKT-0613,The ceiling plaster in Room 204 is flaking onto my bed.,hostel,medium,anonymised
+TKT-0614,The timetable shows two tutorials scheduled simultaneously in different academic blocks.,academics,medium,anonymised
+TKT-0615,Who handles verification of student records for background check agencies?,administration,low,anonymised
+TKT-0616,Where do I get the biometric attendance exemption form when staying at home?,hostel,low,synthetic
+TKT-0617,The bathroom door bolt in Room 405 is bent and doesn't slide into the slot.,hostel,medium,anonymised
+TKT-0618,The table lamp and study chair in my room are missing.,hostel,medium,anonymised
+TKT-0619,Where do we collect the graded mid-semester answer booklets for review?,academics,low,anonymised
+TKT-0620,How do I apply for a formal withdrawal of admission and fee refund under UGC norms?,administration,low,anonymised
+TKT-0621,The VGA cable at the lecture podium in Room 204 has bent pins.,technical support,medium,synthetic
+TKT-0622,The course syllabus link on the student handbook leads to a 404 page.,academics,medium,anonymised
+TKT-0623,My lab attendance wasn't marked even though I signed the physical register.,academics,medium,anonymised
+TKT-0624,I need read/write permissions on the shared project repository server.,technical support,medium,anonymised
+TKT-0625,When is the deadline to submit project progress reports for the mid-term review?,academics,low,synthetic
+TKT-0626,The housekeeping staff skipped sweeping our corridor and emptying dustbins today.,hostel,medium,synthetic
+TKT-0627,How do I book rooms in the university guest house for external examiners?,administration,low,anonymised
+TKT-0628,My course registration failed because a prerequisite grade hadn't been updated.,academics,medium,synthetic
+TKT-0629,The quiz timer on the LMS closed early during our Probability and Statistics test.,academics,medium,anonymised
+TKT-0630,The CAPTCHA image on the student login portal fails to load on Safari.,technical support,medium,anonymised
+TKT-0631,Are online Coursera certifications eligible for value-added course credits this term?,academics,medium,synthetic
+TKT-0632,Are calculators allowed in the Financial Engineering mid-semester exam?,academics,medium,synthetic
+TKT-0633,Can I request a single-occupancy room for my final year due to medical reasons?,hostel,low,anonymised
+TKT-0634,The drinking water tastes strange today; please check the RO filter.,hostel,medium,anonymised
+TKT-0635,What are the office hours of the student record verification desk?,administration,low,synthetic
+TKT-0636,My ERP session keeps logging out every thirty seconds when entering grades.,technical support,low,anonymised
+TKT-0637,The balcony railing in Room 411 feels loose and unsafe.,hostel,medium,synthetic
+TKT-0638,What is the deadline for applying for grade improvement examinations?,academics,low,synthetic
+TKT-0639,Are day scholars allowed to eat lunch in the hostel mess by paying per meal?,hostel,medium,anonymised
+TKT-0640,Can IT help migrate our club's website from the old PHP server to the new host?,technical support,low,synthetic
+TKT-0641,I need an official receipt for the thesis submission fee paid at the cash counter.,administration,medium,synthetic
+TKT-0642,I need an official attendance verification certificate for my visa interview.,administration,medium,synthetic
+TKT-0643,Where do I submit my medical fitness certificate required for final admission confirmation?,administration,low,anonymised
+TKT-0644,Why is the student ERP portal loading extremely slowly during course registration?,technical support,medium,anonymised
+TKT-0645,What is the annual tuition and development fee structure for NRI-sponsored students?,administration,low,synthetic
+TKT-0646,The external hard drive isn't recognized by the USB ports on Lab PC-11.,technical support,medium,anonymised
+TKT-0647,My migration certificate application has been pending for three weeks without updates.,administration,medium,synthetic
+TKT-0648,The network printer in the faculty corridor is offline and queuing print jobs.,technical support,medium,anonymised
+TKT-0649,The course registration webpage threw a database connection error during peak traffic.,technical support,medium,anonymised
+TKT-0650,What is the weightage of the surprise quizzes in Computer Networks?,academics,low,synthetic
+TKT-0651,I need a syllabus copy signed by the academic dean for my credit transfer application.,academics,medium,anonymised
+TKT-0652,There is water seepage on the wall near my almirah after last night's rain.,hostel,medium,synthetic
+TKT-0653,My student Microsoft Office 365 subscription says unlicensed product in Excel.,technical support,medium,anonymised
+TKT-0654,Where can I get the official university seal stamped on my passport verification form?,administration,low,synthetic
+TKT-0655,The Safe Exam Browser failed to launch during our online coding assessment.,technical support,medium,synthetic
+TKT-0656,My Canvas quiz timer ran out even though the page was stuck loading.,technical support,medium,synthetic
+TKT-0657,I need Python virtual environment permissions configured on the lab terminals.,technical support,medium,anonymised
+TKT-0658,How do I request official administrative approval to book the convention center for a fest?,administration,low,anonymised
+TKT-0659,What is the legal procedure to update my surname in official university records?,administration,low,anonymised
+TKT-0660,What is the process for getting a refund of excess mess fees paid at admission?,administration,low,synthetic
+TKT-0661,The bus pass renewal counter is closed; where else can I get my transport card stamped?,administration,low,synthetic
+TKT-0662,Chrome displays a 'Your connection is not private' SSL warning on the exam portal.,technical support,medium,synthetic
+TKT-0663,My internal marks for Data Structures and Algorithms are missing on the student grade portal.,academics,medium,synthetic
+TKT-0664,Emails sent to my university mailing list alias are bouncing back undelivered.,technical support,medium,synthetic
+TKT-0665,I need a warden signature on my leave application before leaving campus today.,hostel,medium,synthetic
+TKT-0666,My student portal profile picture fails to upload with a 'Server Error 500' alert.,technical support,medium,synthetic
+TKT-0667,What are the public dealing hours for the Controller of Examinations and Registrar offices?,administration,low,anonymised
+TKT-0668,I need help setting up eduroam certificates on an iPhone.,technical support,medium,anonymised
+TKT-0669,The LED tube light above my study desk in Room 108 has burned out.,hostel,medium,anonymised
+TKT-0670,The washbasin drain in the second-floor common bathroom is completely clogged.,hostel,medium,synthetic
+TKT-0671,Where do I submit notarized gap-year and anti-ragging affidavits after admission?,administration,low,anonymised
+TKT-0672,The campus firewall is blocking access to Docker Hub during our lab session.,technical support,medium,anonymised
+TKT-0673,Is there an ambulance available near the hostels in case of a late-night emergency?,hostel,high,synthetic
+TKT-0674,How do I check my remaining print quota on the central computer center network?,technical support,low,anonymised
+TKT-0675,I lost my original admission allotment letter from 2025; can I get a certified copy?,administration,low,anonymised
+TKT-0676,How do I configure SSH keys to connect to the college's Linux compute cluster?,technical support,low,anonymised
+TKT-0677,The interactive smartboard pen in Lecture Hall 1 is unresponsive on the right side.,technical support,medium,synthetic
+TKT-0678,Why is GitHub Copilot student pack verification rejecting my academic email?,technical support,medium,synthetic
+TKT-0679,The fingerprint scanner at the research lab door isn't reading any registered users.,technical support,medium,synthetic
+TKT-0680,The window pane in Room 319 cracked during last night's thunderstorm.,hostel,medium,anonymised
+TKT-0681,The clothes drying lines on the hostel terrace are broken and sagging.,hostel,high,anonymised
+TKT-0682,Are parents allowed inside the hostel rooms during move-in day?,hostel,medium,anonymised
+TKT-0683,When does the hostel room allotment portal open for senior students?,hostel,low,synthetic
+TKT-0684,What are the visiting hours for meeting the Registrar or Controller of Examinations?,administration,medium,anonymised
+TKT-0685,Can I get MATLAB and Simulink installed on my personal Windows machine using the campus license?,technical support,low,anonymised
+TKT-0686,Where do I submit the indemnity bond for the upcoming educational excursion?,administration,low,synthetic
+TKT-0687,How do I order a replacement convocation certificate after mine was damaged in a flood?,administration,low,anonymised
+TKT-0688,Can I audit a graduate-level course without it affecting my SGPA?,academics,low,synthetic
+TKT-0689,Where do I report a lost room key so the lock cylinder can be replaced?,hostel,low,anonymised
+TKT-0690,The exam hall seating chart wasn't updated after I changed my elective.,academics,medium,synthetic
+TKT-0691,How do I enroll in remedial coaching sessions for Engineering Physics?,academics,low,synthetic
+TKT-0692,The solar water heater on the roof isn't supplying hot water in the mornings.,hostel,medium,anonymised
+TKT-0693,Where do I apply for a campus vehicle entry sticker for my scooter?,administration,low,anonymised
+TKT-0694,How do I book a room in the parent guest wing when my family visits campus?,hostel,low,synthetic
+TKT-0695,My student portal dashboard is completely blank after logging in via Firefox.,technical support,medium,anonymised
+TKT-0696,The corridor ceiling panel near Room 312 is hanging loose.,hostel,medium,synthetic
+TKT-0697,Can two students team up for the Compiler Design mini-project?,academics,medium,synthetic
+TKT-0698,How do I check my remaining balance on the hostel laundry card?,hostel,low,synthetic
+TKT-0699,Can I opt out of the hostel mess if I have a doctor-prescribed special diet?,hostel,low,synthetic
+TKT-0700,The podium touchscreen controller in the auditorium is frozen and unresponsive.,technical support,medium,synthetic
+TKT-0701,The washing machine on the ground floor of Girls Hostel 2 is displaying an error code.,hostel,medium,anonymised
+TKT-0702,Where do I get a gate pass to take my personal desktop PC out of campus permanently?,administration,low,synthetic
+TKT-0703,My university Outlook email account is locked and won't accept my reset password.,technical support,high,synthetic
+TKT-0704,How do I apply for re-evaluation of my Linear Algebra mid-term answer script?,academics,low,synthetic
+TKT-0705,The exhaust fan in the third-floor toilet is jammed.,hostel,medium,synthetic
+TKT-0706,The water cooler near the Block C staircase is leaking onto the corridor.,hostel,medium,anonymised
+TKT-0707,How do I reset my hostel Wi-Fi MAC address binding after buying a new phone?,technical support,low,anonymised
+TKT-0708,The floor tiles near the entrance of Room 217 are loose and cracked.,hostel,medium,anonymised
+TKT-0709,Who is the academic dean responsible for undergraduate curriculum queries?,academics,low,anonymised
+TKT-0710,What is the deadline for submitting gap-year affidavits for newly admitted students?,administration,low,synthetic
+TKT-0711,What is the procedure for reserving campus guest house rooms for visiting speakers?,administration,low,synthetic
+TKT-0712,Is there a prerequisite course required before registering for Deep Learning?,academics,low,synthetic
+TKT-0713,Can I co-author a journal paper with my thesis supervisor before graduation?,academics,low,anonymised
+TKT-0714,What is the passing grade required in practical viva voce examinations?,academics,low,anonymised
+TKT-0715,Where do I hand over a lost ATM card found near the administrative building entrance?,administration,low,synthetic
+TKT-0716,Are previous semester question banks available on the department Moodle page?,academics,medium,synthetic
+TKT-0717,The toilet seat cover in the third-floor common washroom is cracked.,hostel,medium,synthetic
+TKT-0718,Are electric blankets or room heaters prohibited in the hostel during winter?,hostel,medium,anonymised
+TKT-0719,I need a duplicate copy of my transfer certificate as the original was misplaced.,administration,medium,synthetic
+TKT-0720,When do classes officially commence for newly admitted first-year undergraduate students?,academics,low,synthetic
+TKT-0721,Can you unblock port 8000 for testing our FastAPI backend during the hackathon?,technical support,medium,anonymised
+TKT-0722,Where do I submit the medical fitness certificate required for hostel check-in?,hostel,low,anonymised
+TKT-0723,How do I redeem my free Figma Education and JetBrains student licenses?,technical support,low,anonymised
+TKT-0724,Is the hostel reading room open 24 hours during final exam weeks?,hostel,medium,synthetic
+TKT-0725,How do student societies submit expense bills for reimbursement from the student welfare fund?,administration,medium,anonymised
+TKT-0726,Are musical instruments allowed to be practiced in hostel rooms during evening hours?,hostel,medium,synthetic
+TKT-0727,My institutional Microsoft 365 license shows as expired when I open Word.,technical support,low,anonymised
+TKT-0728,SMS OTP verification codes from the student portal are delayed by twenty minutes.,technical support,medium,anonymised
+TKT-0729,I misplaced my mess dining card; where do I apply for a replacement card?,hostel,low,synthetic
+TKT-0730,How do I file a formal complaint about missing clothes from the drying terrace?,hostel,low,synthetic
+TKT-0731,Where is the administrative helpdesk for international student FRRO registration?,administration,low,anonymised
+TKT-0732,How do I apply for GPU compute time on the department's DGX server?,technical support,low,anonymised
+TKT-0733,Are calculators allowed during the Signals and Systems mid-term test?,academics,medium,anonymised
+TKT-0734,How do I register my parents for guest room accommodation during convocation?,hostel,low,synthetic
+TKT-0735,How are internal assessment marks calculated for theory-cum-lab courses?,academics,medium,synthetic
+TKT-0736,The main gate security guard asked for a printed gate pass instead of the app QR code.,hostel,medium,anonymised
+TKT-0737,How are non-AC and AC hostel rooms allocated to incoming sophomores?,hostel,medium,synthetic
+TKT-0738,I forgot to scan my fingerprint at night attendance yesterday; whom should I inform?,hostel,low,anonymised
+TKT-0739,How do I view my itemized internal marks breakdown before final grades are locked?,academics,high,anonymised
+TKT-0740,I can't sign in to the Moodle mobile app using single sign-on.,technical support,medium,anonymised
+TKT-0741,How do I request a syllabus comparison certificate for transferring universities?,academics,low,anonymised
+TKT-0742,I need temporary administrator privileges on Lab PC-03 to install Arduino drivers.,technical support,medium,anonymised
+TKT-0743,The evaluation rubric for the final capstone demo hasn't been shared with students.,academics,medium,anonymised
+TKT-0744,When does the course registration window open for the upcoming monsoon semester?,academics,low,synthetic
+TKT-0745,Who is the resident warden assigned to Block D this year?,hostel,medium,synthetic
+TKT-0746,How do I get my semester grade sheet verified by the Controller of Examinations?,academics,low,synthetic
+TKT-0747,How do I forward my university emails to my personal Gmail inbox automatically?,technical support,low,anonymised
+TKT-0748,What is the late-entry curfew time for hostel residents on Sundays and holidays?,hostel,low,anonymised
+TKT-0749,How do I request a re-totaling of marks in my Discrete Mathematics answer sheet?,academics,low,anonymised
+TKT-0750,Is there a notarization facility available inside the administrative building?,administration,low,anonymised
+TKT-0751,Where do I submit my application for a change of transport pickup point?,administration,low,anonymised
+TKT-0752,How do I whitelist my personal domain on the university's spam filter?,technical support,low,synthetic
+TKT-0753,Someone parked a motorbike inside the pedestrian walkway of Girls Hostel 1.,hostel,medium,anonymised
+TKT-0754,I need a letter confirming that I have no pending disciplinary actions against me.,administration,medium,synthetic
+TKT-0755,The study table in Room 119 is missing a drawer handle.,hostel,medium,synthetic
+TKT-0756,How do I apply for a makeup mid-term exam after missing it due to hospitalization?,academics,low,synthetic
+TKT-0757,The document camera on the podium in Seminar Room 2 isn't recognized by OBS.,technical support,medium,synthetic
+TKT-0758,There is a Wi-Fi dead zone in the basement study area of the central library.,technical support,medium,synthetic
+TKT-0759,I need a Medium of Instruction certificate stating all courses were taught in English.,administration,medium,anonymised
+TKT-0760,I need a mess rebate for the ten days I was away for an official sports tournament.,hostel,medium,anonymised
+TKT-0761,Is there an oath commissioner or notary available inside the administrative complex?,administration,low,synthetic
+TKT-0762,The water supply in the entire Block C washrooms went dry an hour ago.,hostel,high,synthetic
+TKT-0763,I paid my hostel fee twice due to a bank glitch; how do I initiate a refund?,administration,low,anonymised
+TKT-0764,Can we request extra fans in the hostel dining hall during peak summer?,hostel,medium,synthetic
+TKT-0765,The campus Wi-Fi keeps disconnecting every five minutes in the central library.,technical support,medium,synthetic
+TKT-0766,My hostel room key tag broke; can I get a spare key made through the caretaker?,hostel,low,synthetic
+TKT-0767,Monitor 6 in the CAD lab flickers black every few seconds.,technical support,medium,synthetic
+TKT-0768,How do I apply for emergency financial aid from the student welfare trust?,administration,high,anonymised
+TKT-0769,Who should I contact to change my faculty advisor for the current academic year?,academics,low,synthetic
+TKT-0770,Where can I download the licensed antivirus software provided by the university?,technical support,low,anonymised
+TKT-0771,Who is the faculty coordinator handling undergraduate summer research fellowships?,academics,low,anonymised
+TKT-0772,When does the hostel mess close after dinner service on weekdays?,hostel,low,anonymised
+TKT-0773,I need an official syllabus copy attested by the dean for my MS application.,academics,medium,synthetic
+TKT-0774,Can two students from different sections form a team for the Software Engineering project?,academics,medium,anonymised
+TKT-0775,What is the procedure to bring a personal desktop monitor into the hostel?,hostel,low,anonymised
+TKT-0776,The mess dinner tonight had stale chapatis and watery dal; please look into food hygiene.,hostel,high,anonymised
+TKT-0777,Where do I submit my anti-ragging undertaking and medical form during hostel check-in?,hostel,low,synthetic
+TKT-0778,Are parents permitted to help carry luggage up to the third floor on check-in day?,hostel,medium,anonymised
+TKT-0779,Are guest lectures mandatory for earning seminar credits this semester?,academics,medium,synthetic
+TKT-0780,My caution deposit refund hasn't been credited even two months after submitting no-dues.,administration,medium,synthetic
+TKT-0781,Is there a penalty if I miss the first two weeks of classes due to late visa arrival?,academics,low,synthetic
+TKT-0782,What is the fee and processing time to issue a duplicate student ID card?,administration,low,synthetic
+TKT-0783,When is the last date to pay the semester fees without incurring a late fine?,administration,low,synthetic
+TKT-0784,Where do I submit my income and caste certificates for state scholarship verification?,administration,low,synthetic
+TKT-0785,I need a fee structure breakdown letter to submit to my father's employer for reimbursement.,administration,medium,anonymised
+TKT-0786,How many hours of lab work per week are required for the Embedded Systems course?,academics,medium,synthetic
+TKT-0787,How do I apply for a railway concession form to travel home during the vacation?,administration,low,anonymised
+TKT-0788,The curtain track in Room 114 fell down when I tried to draw the curtains.,hostel,low,anonymised
+TKT-0789,I need a letter from my head of department confirming my final thesis submission date.,academics,medium,synthetic
+TKT-0790,What is the dress code for the final project presentation and viva voce?,academics,low,anonymised
+TKT-0791,The wooden door frame in Room 310 has termite damage near the bottom.,hostel,medium,anonymised
+TKT-0792,Can I take an extra elective this semester to finish my credits early?,academics,low,synthetic
+TKT-0793,Can the AV team set up a livestream and recording rig for Friday's guest lecture?,technical support,medium,synthetic
+TKT-0794,How do I activate my free JetBrains educational license with my college ID?,technical support,low,synthetic
+TKT-0795,I need an official CGPA-to-percentage conversion formula certificate for job applications.,administration,medium,synthetic
+TKT-0796,Do we have regular classes on Saturday to compensate for the festival holiday?,academics,medium,synthetic
+TKT-0797,What is the process for officially changing my name in university records after gazette notification?,administration,low,synthetic
+TKT-0798,Can I withdraw from an audit course before the mid-semester assessment?,academics,low,anonymised
+TKT-0799,The exhaust fan in the ground-floor washroom isn't spinning.,hostel,medium,anonymised
+TKT-0800,My fee waiver under the economically weaker section category hasn't been applied to my invoice.,administration,medium,anonymised
